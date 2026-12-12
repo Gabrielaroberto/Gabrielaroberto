@@ -20,6 +20,7 @@ I'm currently studying **Information Systems Technologies and Programming**, whi
 
 - [Calculadora — C#](https://github.com/Gabrielaroberto/calculadora-csharp)
 - [Jogo do Galo — C#](https://github.com/Gabrielaroberto/jogo-do-galo-csharp)
+- CINELQuiZZ – C#: Quiz game with 3 levels, 4 categories and XML-based high scores.
 - [Yoga Life Studio — HTML, CSS & Bootstrap](https://github.com/Gabrielaroberto/Formacao-Web)
 
 ### 🎯 Career Goals
